@@ -1,0 +1,12 @@
+body {
+    background: #89dcee;
+    color : white;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-family: 'EB Garamond', serif;
+    font-size: 40px;
+    text-align: center;
+}
