@@ -5,8 +5,65 @@ body {
     padding: 0;
 }
 
-h1{
-    font-family: 'EB Garamond', serif;
-    font-size: 40px;
-    text-align: center;
+header h1{
+    font-family: 'Poppins', serif;
+    font-weight : 700;
+    font-size: 30px;
+    margin: 0;
+    text-transform : uppercase;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+header{
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+    border-bottom : 3px solid #e9cb71;
+    padding : 10px 10px;
+}
+
+header h1 a{
+    text-decoration: none;
+    color : #b74706;
+    text-shadow: 0 1.5px 0 rgba(255, 255, 255, 0.35);
+}
+
+header nav{
+    display : flex;
+    flex : 1;
+    justify-content : center;
+}
+
+header nav ul{
+    display :flex;
+    gap : 2rem;
+    margin: 0;
+    padding:0;
+    list-style : none;
+}
+
+header input[type="checkbox"]{
+    display : none;
+}
+
+header label[for="menu-toggle"]{
+    display : none;
+}
+
+header nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    padding : 8px 14px;
+    border-radius: 4px;
+    color : #4a2511
+}
+
+header nav a[aria-current="page"],
+header nav a:hover,
+header nav a:focus-visible {
+  background-color: #3e1f0d;
+  color: #ffffff;
 }
